@@ -1,0 +1,10 @@
+a=29
+b=56
+c=34
+temp=c
+c=b
+b=a
+a=temp
+print("a=",a)
+print("b=",b)
+print("c=",c)
